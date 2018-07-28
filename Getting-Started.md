@@ -1,5 +1,3 @@
-## Getting Started
-
 To start using CherryPicker you will need:
 * An application
 * A test project to use your Cherry Picked objects in
