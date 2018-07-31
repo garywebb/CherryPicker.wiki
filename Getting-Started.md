@@ -157,5 +157,5 @@ public void RefTypeTest2()
 
 ## Next Steps
 
-* Check out the more complex examples at https://github.com/garywebb/CherryPicker/Examples
+* Check out the more complex examples at https://github.com/garywebb/CherryPicker/tree/master/Examples
 * Have a play and see how beautiful you can make your tests!
