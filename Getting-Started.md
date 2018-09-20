@@ -129,7 +129,7 @@ public void DirectlySetRefTypeTest()
     var refTestDataContainer = testDataContainer.CreateChildContainer();
     refTestDataContainer
         .For<Person>(x => x
-            Default(p => p.Address).To(new Address { FirstLine = "112 Mercer Street" }));
+            .Default(p => p.Address).To(new Address { FirstLine = "112 Mercer Street" }));
 
     var albert1 = refTestDataContainer.Build<Person>();
     var albert2 = refTestDataContainer.Build<Person>();
